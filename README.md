@@ -27,3 +27,4 @@
 
 - GitHub: [@arthurcodehub](https://github.com/arthurcodehub)
 - E-mail: [arthurfernandespv2@gmail.com](mailto:arthurfernandespv2@gmail.com)
+- Instagram: [fernandes.zwx_](https://www.instagram.com/fernandes.zwx_/)
