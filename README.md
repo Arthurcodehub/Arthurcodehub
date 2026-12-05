@@ -1,5 +1,4 @@
-<h2 align="center"> <code>&lt;Hello World!! I'm <b>Arthur Fernandes</b>! /&gt;</code></h2>
-## Sobre mim
+<h2 align="center"> <code>&lt;Hello World!! I'm <b>Arthur Fernandes</b>!/&gt;</code></h2>
 
 -  Estudante de programação e tecnologia
 -  Foco em evoluir com disciplina.
