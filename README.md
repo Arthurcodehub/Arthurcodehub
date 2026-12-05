@@ -1,5 +1,4 @@
-# Olá, eu sou o Arthur Fernandes 
-
+<h2 align="center"> <code>&lt;Hello World!! I'm <b>Arthur Fernandes</b>! /&gt;</code></h2>
 ## Sobre mim
 
 -  Estudante de programação e tecnologia
