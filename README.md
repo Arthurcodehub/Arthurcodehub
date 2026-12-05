@@ -1,12 +1,11 @@
-# Olá, eu sou o Arthur Fernandes 👋
+# Olá, eu sou o Arthur Fernandes 
 
-## 🚀 Sobre mim
+## Sobre mim
 
-- 🎓 Estudante de programação e tecnologia
-- 🌱 Aprendendo back-end, DevOps e cibersegurança
-- 🎯 Foco em evoluir com disciplina e constância
+-  Estudante de programação e tecnologia
+-  Foco em evoluir com disciplina.
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 <div align="center">
 
@@ -19,11 +18,7 @@
 
 </div>
 
-## 📂 Projetos
-
-- **[Password-Strength-Checker](https://arthurcodehub.github.io/password-strength-checker)**: Ferramenta CLI em Python para analisar a força de senhas
-
-## 📫 Contato
+## Contato
 
 - GitHub: [@arthurcodehub](https://github.com/arthurcodehub)
 - E-mail: [arthurfernandespv2@gmail.com](mailto:arthurfernandespv2@gmail.com)
