@@ -1,7 +1,7 @@
 <h2 align="center"><code>&lt;Hello World!! I'm <b>Arthur Fernandes</b>!/&gt;</code></h2>
 
 Programming and technology student focused on growing through discipline.<br>
-I’m interested in techonology, network, cybersecurity, web development and DevOps
+I’m interested in techonology, network, cybersecurity, web development and DevOps.
 
 ## Contact
 
