@@ -3,6 +3,7 @@
 Programming and technology student focused on growing through discipline.
 
 ## Tech Stack
+
 <div align="center">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" height="40" alt="Python">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" height="40" alt="HTML5">
@@ -11,6 +12,7 @@ Programming and technology student focused on growing through discipline.
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40" height="40" alt="GitHub">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="40" height="40" alt="Linux">
 </div>
+
 ## Contact
 
 - GitHub: [@arthurcodehub](https://github.com/arthurcodehub)
