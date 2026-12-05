@@ -3,7 +3,7 @@
 Programming and technology student focused on growing through discipline.<br>
 I’m interested in techonology, network, cybersecurity, web development and DevOps.
 
-## Contact
+<h3>Contact</h3> 
 
 - GitHub: [@arthurcodehub](https://github.com/arthurcodehub)
 - Email: [arthurfernandespv2@gmail.com](mailto:arthurfernandespv2@gmail.com)
